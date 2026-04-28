@@ -4,14 +4,7 @@ import React from "react";
 
 const Hero = () => {
   return (
-    <section id="Hero" style={{
-      position: "absolute",
-      inset: 0,
-      background: "rgba(2, 6, 23, 0.6)",
-      backdropFilter: "blur(30px)",
-      zIndex: 1
-    }} className="text-white bg-[#0d0d0e] min-h-screen flex items-center px-6 relative overflow-hidden" style={{
-   
+    <section id="Hero" className="text-white bg-[#0d0d0e] min-h-screen flex items-center px-6 relative overflow-hidden" style={{
   
       backgroundSize: "200% 200%, 200% 200%, 200% 200%, 300% 300%",
       animation: "gradientShift 20s ease infinite",
