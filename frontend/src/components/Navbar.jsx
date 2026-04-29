@@ -42,7 +42,7 @@ const Navbar = () => {
           alt="AdVanta Logo"
           className="h-10 md:h-14 w-auto object-contain bg-gray-300 rounded-full drop-shadow-[0_0_8px_rgba(59,130,246,0.4)]"
         />
-        <span className="hidden sm:block">AdVanta</span>
+        <span className="hidden sm:block">AdsVanta</span>
       </div>
 
       {/* Desktop Menu */}
